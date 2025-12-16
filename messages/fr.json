@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "importExport": "Import-Export",
+    "realEstate": "Immobilier",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Bienvenue chez SunuLink Global",
+    "subtitle": "Votre partenaire de confiance dans le commerce international et l'immobilier au Sénégal",
+    "description": "Nous facilitons les échanges entre l'Afrique et le reste du monde, tout en offrant des solutions immobilières adaptées aux besoins des investisseurs, expatriés et particuliers.",
+    "cta": "Découvrir nos services",
+    "ctaSection": {
+      "title": "Prêt à commencer votre projet ?",
+      "description": "Contactez-nous dès aujourd'hui et découvrez comment nous pouvons vous accompagner.",
+      "contact": "Nous contacter",
+      "whatsapp": "WhatsApp"
+    },
+    "services": {
+      "title": "Nos Services",
+      "importExport": {
+        "title": "Import-Export",
+        "description": "Riz, huiles, fruits, produits alimentaires et biens de consommation"
+      },
+      "realEstate": {
+        "title": "Immobilier",
+        "description": "Vente, location et gestion de villas, appartements et terrains"
+      }
+    },
+    "mission": {
+      "title": "Notre Mission",
+      "content": "Créer des ponts économiques durables entre le Sénégal et le monde, en alliant qualité, fiabilité et innovation."
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "transparency": "Transparence",
+      "excellence": "Excellence",
+      "commitment": "Engagement local"
+    },
+    "vision": {
+      "title": "Notre Vision",
+      "content": "Devenir un acteur clé du commerce et de l'immobilier africain, reconnu pour son professionnalisme et son impact positif."
+    }
+  },
+  "importExport": {
+    "title": "Import-Export",
+    "subtitle": "Connecter les marchés, bâtir l'avenir",
+    "description": "SunuLink Global importe et exporte une large gamme de produits alimentaires essentiels. Nous travaillons avec des producteurs et des distributeurs fiables en Inde, en Asie, Europe, et en Afrique pour garantir qualité et traçabilité.",
+    "products": {
+      "title": "Nos Produits",
+      "rice": {
+        "title": "Riz & Céréales",
+        "description": "Riz parfumé et brisé de qualité supérieure"
+      },
+      "oils": {
+        "title": "Huiles végétales",
+        "description": "Huiles de tournesol et de palme"
+      },
+      "fruits": {
+        "title": "Fruits",
+        "description": "Fruits frais et de saison"
+      },
+      "food": {
+        "title": "Produits alimentaires",
+        "description": "Sucre, farine et autres produits essentiels"
+      },
+      "logistics": {
+        "title": "Logistique & Douanes",
+        "description": "Notre équipe assure le transit, le dédouanement et la livraison jusqu'au client final"
+      }
+    }
+  },
+  "realEstate": {
+    "title": "Immobilier",
+    "subtitle": "Votre partenaire immobilier au Sénégal",
+    "description": "Avec SunuLink Immobilier, trouvez le bien idéal au Sénégal. Nous proposons des villas de standing, appartements modernes et terrains dans les zones les plus recherchées : Dakar, Saly, Diamniadio, Thiès, etc.",
+    "services": {
+      "title": "Nos Services Immobiliers",
+      "villas": {
+        "title": "Villas & Appartements",
+        "description": "Propriétés de standing dans les meilleures zones"
+      },
+      "land": {
+        "title": "Terrains",
+        "description": "Terrains viabilisés et constructibles"
+      },
+      "management": {
+        "title": "Gestion Locative",
+        "description": "Gestion complète de vos biens immobiliers"
+      },
+      "investment": {
+        "title": "Investir au Sénégal",
+        "description": "Notre équipe accompagne les investisseurs étrangers dans toutes les démarches juridiques et administratives"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous sommes à votre écoute",
+    "form": {
+      "heading": "Envoyez-nous un message",
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "message": "Message",
+      "send": "Envoyer",
+      "sending": "Envoi en cours..."
+    },
+    "info": {
+      "address": "Siège : 11 rue Malan, Immeuble Electra 2, Dakar",
+      "phone": "Téléphone",
+      "email": "Email",
+      "whatsapp": "Nous contacter sur WhatsApp"
+    }
+  },
+  "footer": {
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "Tous droits réservés",
+    "slogan": "Connecter les marchés, bâtir l'avenir"
+  }
+}
+
+

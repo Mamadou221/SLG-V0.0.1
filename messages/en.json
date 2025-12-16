@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Home",
+    "importExport": "Import-Export",
+    "realEstate": "Real Estate",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Welcome to SunuLink Global",
+    "subtitle": "Your trusted partner in international trade and real estate in Senegal",
+    "description": "We facilitate exchanges between Africa and the rest of the world, while offering real estate solutions adapted to the needs of investors, expatriates and individuals.",
+    "cta": "Discover our services",
+    "ctaSection": {
+      "title": "Ready to start your project?",
+      "description": "Contact us today and find out how we can support you.",
+      "contact": "Contact us",
+      "whatsapp": "WhatsApp"
+    },
+    "services": {
+      "title": "Our Services",
+      "importExport": {
+        "title": "Import-Export",
+        "description": "Rice, oils, fruits, food products and consumer goods"
+      },
+      "realEstate": {
+        "title": "Real Estate",
+        "description": "Sale, rental and management of villas, apartments and land"
+      }
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "Create sustainable economic bridges between Senegal and the world, combining quality, reliability and innovation."
+    },
+    "values": {
+      "title": "Our Values",
+      "transparency": "Transparency",
+      "excellence": "Excellence",
+      "commitment": "Local Commitment"
+    },
+    "vision": {
+      "title": "Our Vision",
+      "content": "Become a key player in African trade and real estate, recognized for its professionalism and positive impact."
+    }
+  },
+  "importExport": {
+    "title": "Import-Export",
+    "subtitle": "Connecting markets, building the future",
+    "description": "SunuLink Global imports and exports a wide range of essential food products. We work with reliable producers and distributors in India, Asia, Europe, and Africa to guarantee quality and traceability.",
+    "products": {
+      "title": "Our Products",
+      "rice": {
+        "title": "Rice & Cereals",
+        "description": "Premium quality fragrant and broken rice"
+      },
+      "oils": {
+        "title": "Vegetable Oils",
+        "description": "Sunflower and palm oils"
+      },
+      "fruits": {
+        "title": "Fruits",
+        "description": "Fresh and seasonal fruits"
+      },
+      "food": {
+        "title": "Food Products",
+        "description": "Sugar, flour and other essential products"
+      },
+      "logistics": {
+        "title": "Logistics & Customs",
+        "description": "Our team handles transit, customs clearance and delivery to the end customer"
+      }
+    }
+  },
+  "realEstate": {
+    "title": "Real Estate",
+    "subtitle": "Your real estate partner in Senegal",
+    "description": "With SunuLink Real Estate, find the ideal property in Senegal. We offer luxury villas, modern apartments and land in the most sought-after areas: Dakar, Saly, Diamniadio, Thiès, etc.",
+    "services": {
+      "title": "Our Real Estate Services",
+      "villas": {
+        "title": "Villas & Apartments",
+        "description": "Luxury properties in the best areas"
+      },
+      "land": {
+        "title": "Land",
+        "description": "Developed and buildable land"
+      },
+      "management": {
+        "title": "Rental Management",
+        "description": "Complete management of your real estate properties"
+      },
+      "investment": {
+        "title": "Invest in Senegal",
+        "description": "Our team supports foreign investors in all legal and administrative procedures"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to help",
+    "form": {
+      "heading": "Send us a message",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending..."
+    },
+    "info": {
+      "address": "Headquarters: 11 rue Malan, Immeuble Electra 2, Dakar",
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "Contact us on WhatsApp"
+    }
+  },
+  "footer": {
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "slogan": "Connecting markets, building the future"
+  }
+}
+
+
